@@ -213,11 +213,11 @@ function activateScene(scene) {
 ## 🚀 Deployment
 
 ### Deploy to Render
-1. Create account at https://render.com
-2. Connect your GitHub repository
-3. Create new Web Service
-4. Set environment variables
-5. Deploy!
+1. Create an account at https://render.com
+2. Connect your GitHub repository.
+3. Create a new Web Service.
+4. Set the required environment variables.
+5. Deploy the application.
 
 ### Deploy to Heroku
 ```bash
